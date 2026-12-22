@@ -1,0 +1,11 @@
+{
+  "headers": [
+    {
+      "source": "/film-sim.appcache",
+      "headers": [
+        { "key": "Content-Type", "value": "text/cache-manifest" },
+        { "key": "Cache-Control", "value": "no-cache" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id" manifest="film-sim.appcache">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Film Sim: beri foto tampilan film Kodak, Fuji, digicam, dan gaya Jepang. Berjalan langsung di browser, termasuk BlackBerry 10.">
+<title>Film Sim</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="top"></div>
+  <div id="stage">
+    <div id="empty"></div>
+    <div id="viewBox"><canvas id="view"></canvas><div id="ov"></div><div id="cmp"><span></span></div></div>
+    <div id="stageTools"></div>
+    <div id="hist"><canvas id="histCv" width="120" height="52"></canvas></div>
+    <div id="cull"></div>
+    <div id="bar"><span></span></div>
+  </div>
+  <div id="strip"></div>
+  <div id="panel">
+    <div id="grab"><span></span></div>
+    <div id="tabs"></div>
+    <div id="content"></div>
+  </div>
+</div>
+<div id="busy"><div class="busy-card"><div class="spin"></div><div id="busyText"></div><div id="busyBar"><span></span></div></div></div>
+<div id="modalRoot"></div>
+<div id="toast"></div>
+<noscript><p style="padding:24px;color:#fff;font-family:sans-serif">Film Sim butuh JavaScript. Aktifkan JavaScript di browser kamu.</p></noscript>
+<script src="js/00-orient.js"></script>
+<script src="js/01-util.js"></script>
+<script src="js/02-data.js"></script>
+<script src="js/03-exif.js"></script>
+<script src="js/04-engine.js"></script>
+<script src="js/05-lut.js"></script>
+<script src="js/06-image.js"></script>
+<script src="js/07-collage.js"></script>
+<script src="js/08-ui.js"></script>
+<script src="js/09-app.js"></script>
+<script src="js/10-tabs.js"></script>
+<script src="js/11-dialogs.js"></script>
+</body>
+</html>

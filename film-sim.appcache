@@ -1,0 +1,25 @@
+CACHE MANIFEST
+# versi 1 - ubah angka ini setiap kali ada file yang diganti
+
+CACHE:
+index.html
+css/style.css
+favicon.svg
+favicon-32.png
+apple-touch-icon.png
+assets/logos/blackberry.svg
+js/00-orient.js
+js/01-util.js
+js/02-data.js
+js/03-exif.js
+js/04-engine.js
+js/05-lut.js
+js/06-image.js
+js/07-collage.js
+js/08-ui.js
+js/09-app.js
+js/10-tabs.js
+js/11-dialogs.js
+
+NETWORK:
+*
