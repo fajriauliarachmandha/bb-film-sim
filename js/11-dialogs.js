@@ -342,6 +342,10 @@
       return;
     }
     buildChrome();
+    if (!A.renderTab) {
+      document.body.appendChild(h('div', { style: { position: 'fixed', left: '0', right: '0', top: '60px', zIndex: '99999', padding: '12px', color: '#fff', backgroundColor: '#b00020', font: '14px sans-serif' }, text: 'File js/10-tabs.js tidak termuat atau mengandung error. Buka /js/10-tabs.js di browser untuk memeriksanya.' }));
+      return;
+    }
     A.renderTab(); A.layout(); A.updateStage(); A.renderCull(); A.updateHistoryButtons();
     FS.onLogosChange = FS.debounce(function () { if (A.cur()) A.schedule(false); }, 200);
     FS.loadLogos();
